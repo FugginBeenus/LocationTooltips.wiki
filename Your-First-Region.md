@@ -2,15 +2,21 @@
 
 This takes about two minutes. By the end you will have a named area that shows up on screen when you walk into it.
 
-## Step 1: get a Region Wand
+## Step 1, get a Region Wand
 
 Craft one from a compass and two sticks. The compass goes top right, then a stick below and left of it, running diagonally down.
+
+```
+      C
+   S
+S
+```
 
 If you are in creative, it is in the Location Tooltip creative tab along with the Admin Compass.
 
 ![Crafting the Region Wand](images/craft-region-wand.png)
 
-## Step 2: mark two corners
+## Step 2, mark two corners
 
 Right click a block. That is your first corner, and you will get a note on screen confirming it.
 
@@ -22,17 +28,17 @@ The two blocks are opposite corners of a box, so pick them like you are drawing 
 
 If you pick a bad corner, right click a third block. That throws the selection away and starts again from the block you just clicked.
 
-## Step 3: name it
+## Step 3, name it
 
 Sneak and right click, and the naming screen opens.
 
 Type a name in the box at the top. Below that is the protection grid, which you can ignore entirely for now. Everything in it starts on Inherit, which means "leave it as it is", and that is a perfectly good place to start.
 
-![The region naming screen](images/naming-screen.png)
+![The region screen, here editing an existing one. Creating looks the same, with a Create button instead of Save](images/naming-screen.png)
 
 Click Create. The region is live immediately.
 
-## Step 4: walk into it
+## Step 4, walk into it
 
 The pill at the top of your screen changes from Wilderness to whatever you just typed. Walk out and it goes back.
 
