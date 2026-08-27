@@ -18,7 +18,9 @@ Underneath that, there is a region system. You mark out a box in the world, give
 
 **Villages that already have names.** Every village in the world gets a place name like Winterdell or Frost Shire without you doing anything. If you run Waystones, the waystone name wins instead.
 
-**Extra pills if you want them.** Coordinates, biome and a clock, each switched on separately and placed wherever you like.
+**Extra pills if you want them.** A clock, your coordinates, the biome and your frame rate, each switched on separately.
+
+**Drag them wherever you want.** There is an editor built in. Open it, drag a pill, drop it. It snaps to edges and to the middle of the screen, and pills you park together line up into a neat row.
 
 ## Start here
 

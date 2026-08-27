@@ -24,9 +24,9 @@ That is the only hard requirement. Everything below is optional.
 
 ## Optional companions
 
-**Cloth Config** gives you the settings screen. Without it the mod still runs perfectly well, you just have to edit the config file by hand instead of clicking things. If you want to change how the pills look without opening a text editor, install this.
+**Mod Menu** puts a Settings button next to Location Tooltip in your mod list, which is how you reach the HUD editor and the appearance settings. Worth having.
 
-**Mod Menu** puts a Settings button next to Location Tooltip in your mod list. It needs Cloth Config installed to be useful, since Cloth Config is what draws the actual screen. If you have Mod Menu but not Cloth Config, the button will not do anything.
+**Cloth Config** used to be needed for the settings screen. It is not any more, since the mod draws its own. It is still listed as an optional dependency so nothing breaks if another mod pulls it in, but you do not need it.
 
 **Waystones** is picked up automatically if you have it. When a waystone sits inside a village, the village takes the waystone's name. See [Villages and Structures](Villages-and-Structures) for how that plays with the automatic naming.
 

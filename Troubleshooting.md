@@ -64,9 +64,11 @@ Borders sit behind water and stained glass from 0.5.3 onwards. That is deliberat
 
 ## The config screen will not open
 
-You need Cloth Config installed. Mod Menu on its own gives you the button but Cloth Config is what draws the screen behind it.
+Install Mod Menu. It is what puts the Settings button next to Location Tooltip in your mod list.
 
-Without either, everything is still configurable by editing `config/locationtooltip.json` and restarting.
+From 0.6.0 onwards you do not need Cloth Config for this. The mod draws its own screens. If you are on an older version, Cloth Config was required and that is probably what is missing.
+
+Without Mod Menu, everything is still configurable by editing `config/locationtooltip.json`.
 
 ## The screens run off the edge of my window
 
