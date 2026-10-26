@@ -37,7 +37,7 @@ If you are just here to move the pill somewhere else, go to [The HUD](The-HUD).
 - [The HUD](The-HUD), the pills and how to place them
 - [Regions](Regions), creating, naming, nesting and ownership
 - [Protections](Protections), all eleven flags and how they resolve
-- [The Admin Compass](The-Admin-Compass), the management panel
+- [The Admin Compass](The-Admin-Compass), the region book
 - [Villages and Structures](Villages-and-Structures), automatic tagging and naming
 - [Commands](Commands), the full reference
 - [Configuration](Configuration), every setting in both config files

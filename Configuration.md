@@ -1,40 +1,36 @@
 # Configuration
 
-Almost everything you might want to change has a screen. Open your mod list, find Location Tooltip and hit Settings, and you get a small menu with two ways in.
+Almost everything you might want to change has a screen. Open your mod list, find Location Tooltip and hit Settings, and a book opens with everything on one spread.
 
-**Move the pills** opens the editor, where you drag the pills around. That covers everything about where things sit, so there are no position numbers to type any more. See [The HUD](The-HUD).
+![The settings book](images/settings.png)
 
-**Appearance** covers which pills show and how they look.
+The left page picks which pills show and the right page sets how they look. Changes apply straight away, and the book sits low on the screen so you can watch your pills change above it.
+
+**Move pills**, under the book, opens the editor where you drag the pills around. That covers everything about where things sit, so there are no position numbers to type. See [The HUD](The-HUD).
 
 You do not need Cloth Config for any of this. The mod draws its own screens. Cloth Config is still listed as an optional dependency so nothing breaks if you have it, but it is no longer used.
 
-## What is on the Appearance screen
+## What is in the book
 
-### Which pills show
+### Pills, the left page
 
 Region name, Clock, 24 hour time, Coordinates, Biome and FPS. Region, clock, coordinates and biome are on by default. FPS is off.
 
-### Size
+### Style, the right page
 
 **Size** is the one that matters. It scales the text and the icons together, so bigger just means bigger. Runs from 0.5 to 2.5.
 
-**Gap between pills** is the space between pills that share a spot, from 0 to 48.
-
-### Fine tuning
-
-Two knobs you probably will not need.
+**Gap** is the space between pills that share a spot, from 0 to 48.
 
 **Padding** is the space between the text and the pill edge, 0 to 24.
 
 **Height** stretches or squashes the pill without changing the text size, 0.5 to 2.5.
 
-### Look
+**Opacity** is how solid the pill is behind the text, 0 to 1. At 0 you get floating text with no pill at all.
 
-**Background** is how solid the pill is behind the text, 0 to 1. At 0 you get floating text with no pill at all.
+**Corners** from 0 to 16. At 0 the corners are square. At 1 you get a single pixel clipped off each corner. Higher values round them properly, up to half the pill height.
 
-**Corner rounding** from 0 to 16. At 0 the corners are square. At 1 you get a single pixel clipped off each corner. Higher values round them properly. It caps at half the pill height, so very large values stop making a difference.
-
-**Border width** from 0 to 4, drawn as a ring around the outside of the pill.
+**Border** from 0 to 4, drawn as a ring around the outside of the pill.
 
 **Text shadow** on or off.
 

@@ -24,7 +24,7 @@ That is the only hard requirement. Everything below is optional.
 
 ## Optional companions
 
-**Mod Menu** puts a Settings button next to Location Tooltip in your mod list, which is how you reach the HUD editor and the appearance settings. Worth having.
+**Mod Menu** puts a Settings button next to Location Tooltip in your mod list, which is how you reach the settings book and the pill editor. Worth having.
 
 **Cloth Config** used to be needed for the settings screen. It is not any more, since the mod draws its own. It is still listed as an optional dependency so nothing breaks if another mod pulls it in, but you do not need it.
 

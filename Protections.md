@@ -4,7 +4,7 @@ Every region carries a set of switches that decide what people can do inside it.
 
 The important thing about flags is that they belong to the place, not to the player. You are not giving a person permission to break blocks, you are saying blocks in this box cannot be broken. That applies to everyone.
 
-![The protection grid on the region screen](images/naming-screen.png)
+![The protection icons on the region book](images/edit-region.png)
 
 ## Three states, not two
 
@@ -18,7 +18,7 @@ Each flag has three settings, and the third one is the one that makes nesting wo
 
 Everything starts on Inherit. A brand new region changes nothing about how the world behaves until you actually set something.
 
-Click a flag to cycle through the three.
+On the screen each flag is an icon. Click it to cycle through the three. A plain icon is Inherit, green is Allow and red is Deny. Hover an icon to see its name and setting.
 
 ## How a flag gets decided
 
@@ -59,7 +59,7 @@ Admins bypass nothing here. If a region denies block breaking, it denies it for 
 
 ## Setting them
 
-**On the screen.** Whenever you create or edit a region, the grid is right there. Click to cycle, then save.
+**On the screen.** Whenever you create or edit a region, the icons are on the right page. Click to cycle, then save.
 
 **With commands.** `/ltregion flag <flag> allow`, `deny` or `inherit` sets a flag on the smallest region you are standing in.
 

@@ -68,7 +68,7 @@ Off by default. Turn it on and a player who finds a village can give it a name.
 /ltregion structures villagenames players on
 ```
 
-Once it is on, a player standing in a village opens their Admin Compass and the village is in the list with a Name button on it. Click it, type a name, done. There is also `/ltname <name>` for anyone who would rather type.
+Once it is on, a player standing in a village opens their Admin Compass and the village is in the list. Pick it, press **Name it** under the book, type a name, done. There is also `/ltname <name>` for anyone who would rather type.
 
 ### What it does not give them
 

@@ -16,15 +16,19 @@ The pills are the bits that sit on your screen. There are five of them, they all
 
 **FPS.** Your frame rate. Off by default.
 
-Turn any of them on or off on the Appearance screen.
+Turn any of them on or off on the left page of the settings book.
 
 ## Moving them
 
-Open your mod list, find Location Tooltip, hit Settings and choose **Move the pills**.
+Open your mod list, find Location Tooltip, hit Settings and press **Move pills** under the book.
 
 The world dims, your pills stay exactly where they are with an outline around each one, and you drag them wherever you want. Drop a pill and it stays there. That is the whole thing.
 
+![Dragging the clock pill into the top left zone](images/move-pills.png)
+
 A few things make it easier to be precise.
+
+**Zones show where it will stick.** While you drag, faint lines split the screen into six zones and the one your pill is in lights up, with a label like *Top left*. The pill stays attached to that part of the screen if the window changes size.
 
 **It snaps to edges.** Bring a pill within a few pixels of a screen edge and it goes flush, with a line along that edge to show it caught.
 
@@ -42,7 +46,7 @@ The order within a row is fixed: region, then clock, then coordinates, then FPS,
 
 ## Making them look different
 
-Everything about how the pills look is on the **Appearance** screen, next to Move the pills. Size, background opacity, corner rounding, border, padding and text shadow. Every setting applies as you drag the slider, and the panel sits low on the screen so you can watch your pills change while you adjust them.
+Everything about how the pills look is on the right page of the settings book: size, gap, padding, height, opacity, corners, border and text shadow. Every setting applies as you drag the slider, and the book sits low on the screen so you can watch your pills change while you adjust them.
 
 Full list in [Configuration](Configuration).
 

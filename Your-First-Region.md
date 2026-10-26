@@ -30,11 +30,11 @@ If you pick a bad corner, right click a third block. That throws the selection a
 
 ## Step 3, name it
 
-Sneak and right click, and the naming screen opens.
+Sneak and right click, and a book opens.
 
-Type a name in the box at the top. Below that is the protection grid, which you can ignore entirely for now. Everything in it starts on Inherit, which means "leave it as it is", and that is a perfectly good place to start.
+Type a name on the left page. The protection icons on the right page can wait. They all start on Inherit, which means "leave it as it is", and that is a perfectly good place to start.
 
-![The region screen, here editing an existing one. Creating looks the same, with a Create button instead of Save](images/naming-screen.png)
+![Naming a new region](images/new-region.png)
 
 Click Create. The region is live immediately.
 
@@ -52,7 +52,7 @@ That is a working region. Everything else in this wiki is refinement on top of t
 
 **Put something inside it.** Regions can sit inside other regions, and the smallest one you are standing in is the one that shows. A market district with individual stalls inside it works exactly how you would hope. See [Regions](Regions).
 
-**Manage what you have made.** Craft an Admin Compass and you get a searchable list of your regions with edit and delete buttons. See [The Admin Compass](The-Admin-Compass).
+**Manage what you have made.** Craft an Admin Compass and you get a searchable book of your regions, where you can edit or delete them. See [The Admin Compass](The-Admin-Compass).
 
 **Move the pill.** If the top centre is in your way, [The HUD](The-HUD) covers moving it and turning on the coordinates and biome pills.
 

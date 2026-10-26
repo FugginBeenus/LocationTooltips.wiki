@@ -79,6 +79,6 @@ Regions are saved as soon as you change them, so you do not need to worry about 
 
 ## Deleting
 
-From the Admin Compass, hit Delete on the row. There is no confirmation step, so be a little careful with it.
+From the Admin Compass, pick the region and press Delete, then press it again to confirm.
 
 Deleting a region does not affect anything inside it. Blocks stay, nested regions stay and keep working, and the only thing that changes is that the name and any protections that region was providing stop applying.
